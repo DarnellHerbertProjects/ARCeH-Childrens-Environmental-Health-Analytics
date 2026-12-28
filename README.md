@@ -34,11 +34,17 @@ Conducted exploratory data analysis (EDA).
 Created a scatter plot to visually examine the relationship between noise exposure and academic outcomes.
 # Tools and Skills
 Python
+
 Pandas
+
 Matplotlib
+
 Google Colab
+
 Data Cleaning
+
 Missing Data Assessment
+
 Exploratory Data Analysis
 # Project Status
 This project is ongoing. Further statistical analysis and interpretation will be added as additional project phases are completed.
